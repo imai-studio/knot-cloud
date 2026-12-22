@@ -23,7 +23,7 @@
     "@neondatabase/serverless": "1.1.0",
     "@react-email/components": "1.0.12",
     "@upstash/redis": "1.35.6",
-    "better-auth": "1.7.2",
+    "better-auth": "1.7.16",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "kysely": "0.28.17",
